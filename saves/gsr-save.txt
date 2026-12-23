@@ -1,0 +1,13 @@
+GSR1
+seed 1797805666
+ship 6935.000000 52.000000 305.000000 0.000000 0.000000
+docked 1
+star 0
+hull 100.000000
+score 140
+credits 86
+hold 0 0 0 0
+ammo 10
+guns 2
+torp 0
+r 0
