@@ -1,0 +1,10 @@
+loaded 9 of 9
+bpip1.wav 6656
+bpip2.wav 4608
+bpip3.wav 4608
+ehum.wav 29562
+flatbeat.wav 22050
+hkhit.wav 1396
+mineex.wav 22148
+plhit.wav 1396
+rpop.wav 22180
